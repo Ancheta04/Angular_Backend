@@ -16,13 +16,14 @@
       "pass": "jVWqSaaubnp3dYgX2D"
     }
   },
-  
+
   "ai": {
     "provider": "gemini",
-    "openaiApiKey": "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",
-    "geminiApiKey": "AIzaSyCDoQSuzhDpbAq_LvyOft0muWvXVZmtN2I",
+    "openaiApiKey": "",
+    "geminiApiKey": "",
     "model": "gemini-flash-latest",
     "maxTokens": 1000,
     "temperature": 0.7
   }
 }
+
